@@ -1,12 +1,12 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.1.4 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.1.5 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.4/TPM-0.1.4-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.4)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.5/TPM-0.1.5-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.5)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
-![TPM mit P3C und H2S, Beispieldaten](images/DE-main014.png)
+![TPM mit P3C und H2S, Beispieldaten](images/DE-meter-main015.png)
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
@@ -26,7 +26,17 @@ Zoome am Mauszeiger bis 5× und verschiebe den Ausschnitt mit gedrückter mittle
 
 Die hervorgehobene Nummer hinter „Düse“ zeigt beim P3C das aufgenommene Hotend. Das Symbol **≈** kennzeichnet geschätzte Zeiten. Unter dem eingekreisten **i** findest du die letzte Statusmeldung und, sofern verfügbar, die Betriebsstunden.
 
+### Strommessung und Druckhistorie
+
+Ordne jedem Drucker eine Messsteckdose zu. Im Hauptfenster stehen die aktuelle Leistung in Watt und der Verbrauch des Druckauftrags in kWh. Die Statistik trennt den Druckverbrauch vom Gesamtverbrauch. Filtere nach Tag, Monat, Jahr oder eigenem Zeitraum. LEDVANCE wurde am Gerät getestet, Shelly mit Beispieldaten.
+
+![Historie und Statistik · Beispieldaten](images/DE-statistics0015.png)
+
+[Strommessung](https://github.com/Thorty88/TPM-Downloads/wiki/DE-15) · [Historie und Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16)
+
 ### Welche Drucker wurden getestet?
+
+[Kompatibilität](https://github.com/Thorty88/TPM-Downloads/wiki/DE-17)
 
 **Am Gerät getestet** · P3C mit AMS 3P und H2S mit zwei AMS 2 Pro. Geprüft wurden Livebild und Statusdaten. Andere Ausstattungen können sich anders verhalten.
 
@@ -40,11 +50,11 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.1.4 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.4/TPM-0.1.4-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.4)
+[**Download TPM 0.1.5 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.5/TPM-0.1.5-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.5)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
-![TPM with sample data and test images for P3C and H2S](images/EN-main014.png)
+![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
 ### Getting started
 
@@ -62,7 +72,17 @@ Zoom up to 5× at the pointer. Hold the middle mouse button to pan. Click the zo
 
 The highlighted number next to Nozzle identifies the active P3C hotend. **≈** marks estimated times. Click the circled **i** for the last status report and operating hours when available.
 
+### Power and print history
+
+Assign a metering plug to each printer. See current power in watts and energy per job in kWh. Filter by day, month, year or a custom date range and compare printing energy with total energy. LEDVANCE was tested on hardware and Shelly in simulation.
+
+![History and statistics · Sample data](images/EN-statistics0015.png)
+
+[Power monitoring](https://github.com/Thorty88/TPM-Downloads/wiki/EN-15) · [History and statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16)
+
 ### Which printers have been tested?
+
+[Compatibility](https://github.com/Thorty88/TPM-Downloads/wiki/EN-17)
 
 **Tested on hardware** · P3C with AMS 3P and H2S with two AMS 2 Pro units. We checked live video and status reports. Other configurations may behave differently.
 
@@ -76,6 +96,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.1.4 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
-
-[FFmpeg 8.1.2 · Quellcode für ältere Versionen / Source for older releases](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.1/FFmpeg-8.1.2-source.tar.gz)
+TPM 0.1.5 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
