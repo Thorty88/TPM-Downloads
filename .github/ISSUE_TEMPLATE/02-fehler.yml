@@ -1,0 +1,49 @@
+name: "🐛 Fehler melden / Report a bug"
+description: "Beschreibe einen Fehler in TPM. / Describe a problem in TPM."
+title: "[Fehler / Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Deutsch oder Englisch genügt.** Alle Beiträge sind öffentlich. Entferne Zugangscodes, Seriennummern und IP-Adressen auch aus Bildern und Protokollen.
+
+        **German or English is fine.** All posts are public. Remove access codes, serial numbers and IP addresses from text, screenshots and logs.
+  - type: input
+    id: version
+    attributes:
+      label: "TPM-Version / TPM version"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: "Windows-Version / Windows version"
+    validations:
+      required: false
+  - type: input
+    id: printer
+    attributes:
+      label: "Druckermodell und AMS, falls relevant / Printer and AMS if relevant"
+    validations:
+      required: false
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Schritte zum Nachstellen / Steps to reproduce"
+      description: "Was hast du vor dem Fehler gemacht? / What did you do before the issue occurred?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Was ist passiert? / What happened?"
+      description: "Falls vorhanden, füge die bereinigte Fehlermeldung ein. / Include the redacted error message if available."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Erwartetes Verhalten / Expected behavior"
+      description: "Was sollte stattdessen passieren? / What did you expect to happen?"
+    validations:
+      required: true

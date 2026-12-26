@@ -1,0 +1,30 @@
+name: "💡 Verbesserung vorschlagen / Suggest an improvement"
+description: "Teile eine Idee für TPM. / Share an idea for TPM."
+title: "[Idee / Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Deutsch oder Englisch genügt.** Alle Beiträge sind öffentlich. Entferne Zugangscodes, Seriennummern und IP-Adressen auch aus Bildern und Protokollen.
+
+        **German or English is fine.** All posts are public. Remove access codes, serial numbers and IP addresses from text, screenshots and logs.
+  - type: textarea
+    id: context
+    attributes:
+      label: "Anwendungsfall / Use case"
+      description: "Bei welcher Aufgabe fehlt dir etwas? / What are you trying to do?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Dein Vorschlag / Your suggestion"
+      description: "Wie könnte TPM diese Aufgabe erleichtern? / How could TPM make this easier?"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: "Druckermodell oder Zubehör, falls relevant / Printer or accessory if relevant"
+    validations:
+      required: false

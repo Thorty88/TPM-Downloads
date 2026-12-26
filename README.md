@@ -38,9 +38,11 @@ Sind nach Druckende alle Düsen unter 50 °C oder ist das Licht aus, pausiert da
 
 ---
 
+[Fehler melden](https://github.com/Thorty88/TPM-Downloads/issues/new?template=02-fehler.yml) · [Verbesserung vorschlagen](https://github.com/Thorty88/TPM-Downloads/issues/new?template=03-idee.yml)
+
 ### Dein Drucker fehlt? Hilf beim Testen!
 
-Einige Druckermodelle fehlen noch oder werden nur teilweise unterstützt. Wenn du dein Modell mit TPM testen möchtest, [melde dich über GitHub Issues](https://github.com/Thorty88/TPM-Downloads/issues/new?title=Druckertest%20%2F%20Printer%20test%20-%20). Schreib kurz, welchen Drucker du hast, welches AMS du gegebenenfalls nutzt und was du ausprobieren möchtest. Wenn du TPM schon getestet hast, hilft auch ein Hinweis, was funktioniert und was fehlt.
+Einige Druckermodelle fehlen noch oder werden nur teilweise unterstützt. Wenn du dein Modell mit TPM testen möchtest, [melde dich über GitHub Issues](https://github.com/Thorty88/TPM-Downloads/issues/new?template=01-druckertest.yml). Schreib kurz, welchen Drucker du hast, welches AMS du gegebenenfalls nutzt und was du ausprobieren möchtest. Wenn du TPM schon getestet hast, hilft auch ein Hinweis, was funktioniert und was fehlt.
 
 Issues sind öffentlich. Bitte entferne Zugangscodes, Seriennummern und IP-Adressen auch aus Screenshots.
 
@@ -63,9 +65,11 @@ Monitor two Bambu Lab printers over your local network. The screenshots above sh
 
 From 0.1.2 use **Settings → Check for updates**. From 0.1.1 uninstall the previous version and set up printers again. LAN video and status were tested on P3C and H2S. Other profiles depend on the model and firmware.
 
+[Report a bug](https://github.com/Thorty88/TPM-Downloads/issues/new?template=02-fehler.yml) · [Suggest an improvement](https://github.com/Thorty88/TPM-Downloads/issues/new?template=03-idee.yml)
+
 ### Missing your printer? Help test TPM!
 
-Some printer models are missing or only partially supported. If you’re willing to test yours, [get in touch through GitHub Issues](https://github.com/Thorty88/TPM-Downloads/issues/new?title=Druckertest%20%2F%20Printer%20test%20-%20). Tell us your printer model, which AMS you use if any, and what you’d like to try. If you’ve already tested TPM, let us know what works and what’s missing.
+Some printer models are missing or only partially supported. If you’re willing to test yours, [get in touch through GitHub Issues](https://github.com/Thorty88/TPM-Downloads/issues/new?template=01-druckertest.yml). Tell us your printer model, which AMS you use if any, and what you’d like to try. If you’ve already tested TPM, let us know what works and what’s missing.
 
 Issues are public. Please remove access codes, serial numbers and IP addresses from your message and screenshots.
 

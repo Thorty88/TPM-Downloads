@@ -1,0 +1,42 @@
+name: "🖨️ Neues Druckermodell testen / Test a printer"
+description: "Biete einen Test an oder teile Ergebnisse. / Offer to test or share results."
+title: "[Druckertest / Printer test] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Deutsch oder Englisch genügt.** Alle Beiträge sind öffentlich. Entferne Zugangscodes, Seriennummern und IP-Adressen auch aus Bildern und Protokollen.
+
+        **German or English is fine.** All posts are public. Remove access codes, serial numbers and IP addresses from text, screenshots and logs.
+  - type: input
+    id: model
+    attributes:
+      label: "Druckermodell / Printer model"
+    validations:
+      required: true
+  - type: input
+    id: ams
+    attributes:
+      label: "AMS und Zubehör / AMS and accessories"
+    validations:
+      required: false
+  - type: input
+    id: firmware
+    attributes:
+      label: "Firmware und TPM-Version / Firmware and TPM version"
+    validations:
+      required: false
+  - type: textarea
+    id: test
+    attributes:
+      label: "Was möchtest du testen? / What would you like to test?"
+      description: "Zum Beispiel Livebild, Temperaturen oder Filamentanzeige. / For example, live video, temperatures or filament display."
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: "Bisherige Ergebnisse / Results so far"
+      description: "Was funktioniert, was fehlt? Leer lassen, wenn du erst testen möchtest. / What works and what is missing? Leave blank if you have yet to test."
+    validations:
+      required: false
