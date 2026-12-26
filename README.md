@@ -32,6 +32,18 @@ Sind nach Druckende alle Düsen unter 50 °C oder ist das Licht aus, pausiert da
 2. Öffne **Einstellungen → Drucker hinzufügen**. Wähle einen gefundenen Drucker oder trage die Daten manuell ein. Halte den LAN-Zugangscode bereit und vergib einen eigenen Namen.
 3. Fehlt das Livebild, stoppe die Kameraansicht für diesen Drucker in Bambu Studio und prüfe die LAN-Liveansicht am Gerät. **F1** öffnet die Anleitung.
 
+#### IP-Adresse, Zugangscode und Livebild finden
+
+Öffne am P3C oder H2S über das Zahnrad die Einstellungen und wähle „Nur LAN“. Die Menübezeichnung kann je nach Firmware abweichen. Lies die Werte auf deinem eigenen Display ab. Die Grafik zeigt erfundene Beispiele.
+
+![P3C und H2S mit Markierungen für IP, Zugangscode und LAN-Liveansicht](images/lan-display.png)
+
+① IP-Adresse und ② Zugangscode gehören in die gleichnamigen Felder in TPM. Verwende den Zugangscode des Druckers. Dein WLAN-Passwort brauchst du dafür nicht.
+
+③ Schalte „Liveansicht im LAN-Modus“ ein, wenn du das Kamerabild direkt in TPM sehen möchtest. Damit gibt der Drucker das Video im Heimnetz frei. Für Druckstatus, Temperaturen und Fortschritt kann dieser Schalter aus bleiben.
+
+Lass den oberen Schalter „Nur LAN“ unverändert. Für das Livebild muss er nicht eingeschaltet sein. Wenn du ihn aktivierst, trennt der Drucker die Verbindung zu Bambu Cloud und Bambu Handy.
+
 **Update von 0.1.2** · Einstellungen → Nach Updates suchen. Bei 0.1.1 zuerst die alte Version deinstallieren und die Drucker neu einrichten.
 
 **Kompatibilität** · LAN-Bild und Status wurden mit P3C und H2S erprobt. Bei weiteren Profilen hängen die verfügbaren Daten von Modell und Firmware ab.
@@ -62,6 +74,18 @@ Monitor two Bambu Lab printers over your local network. The screenshots above sh
 1. Download the single offline installer with .NET and FFmpeg included. Windows may warn about the self-signed test certificate. No certificate installation is required.
 2. Open **Settings → Add printer**. Select a discovered printer or enter its details manually. Provide the LAN access code and choose a name.
 3. If video is unavailable, stop live view for that printer in Bambu Studio and check LAN live view on the printer. Press **F1** for the guide.
+
+#### Find the IP address, access code and live view setting
+
+On the P3C or H2S, tap the gear to open Settings and select “LAN Only”. Menu names can vary by firmware. Use the values from your own display. The German illustration shows fictional examples.
+
+![P3C and H2S display with IP address, access code and LAN live view marked](images/lan-display.png)
+
+Enter ① IP address and ② access code (“Zugangscode”) in the matching fields in TPM. Use the code shown on the printer. Your Wi-Fi password is not required.
+
+③ Enable LAN live view (“Liveansicht im LAN-Modus”) for direct video in TPM. This makes the camera stream available on your local network. You can leave it off for print status, temperatures and progress alone.
+
+Leave the top “LAN Only” switch (“Nur LAN”) unchanged. Live video works with it off. Enabling it disconnects the printer from Bambu Cloud and Bambu Handy.
 
 From 0.1.2 use **Settings → Check for updates**. From 0.1.1 uninstall the previous version and set up printers again. LAN video and status were tested on P3C and H2S. Other profiles depend on the model and firmware.
 
