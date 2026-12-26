@@ -26,9 +26,15 @@ Zoome am Mauszeiger bis 5× und verschiebe den Ausschnitt mit gedrückter mittle
 
 Die hervorgehobene Nummer hinter „Düse“ zeigt beim P3C das aufgenommene Hotend. Das Symbol **≈** kennzeichnet geschätzte Zeiten. Unter dem eingekreisten **i** findest du die letzte Statusmeldung und, sofern verfügbar, die Betriebsstunden.
 
-### Dein Drucker fehlt?
+### Welche Drucker wurden getestet?
 
-P3C und H2S wurden mit echten Geräten geprüft. Weitere Modelle können fehlen oder nur teilweise funktionieren. [Beim Testen helfen](https://github.com/Thorty88/TPM-Downloads/issues/new?template=01-druckertest.yml) · [Fehler melden](https://github.com/Thorty88/TPM-Downloads/issues/new?template=02-fehler.yml) · [Idee einreichen](https://github.com/Thorty88/TPM-Downloads/issues/new?template=03-idee.yml)
+**Am Gerät getestet** · P3C mit AMS 3P und H2S mit zwei AMS 2 Pro. Geprüft wurden Livebild und Statusdaten. Andere Ausstattungen können sich anders verhalten.
+
+**Noch nicht am Gerät getestet** · A1 mini, A1, A2L, P1P, P1S, P2S, H3C, X1, X1 Carbon, X1E, X2D, H2C, H2D, H2D Pro.
+
+Für diese Modelle sind wir auf Rückmeldungen aus der Community angewiesen. Wird dein Drucker erkannt? Funktionieren Livebild, Temperaturen und Filamentanzeige? Auch wenn alles klappt, hilft uns ein kurzer Bericht mit Druckermodell, TPM-Version, Firmware und angeschlossenen AMS. Fehlt dein Modell in der Liste, melde dich ebenfalls gern.
+
+[Beim Testen helfen](https://github.com/Thorty88/TPM-Downloads/issues/new?template=01-druckertest.yml) · [Fehler melden](https://github.com/Thorty88/TPM-Downloads/issues/new?template=02-fehler.yml) · [Idee einreichen](https://github.com/Thorty88/TPM-Downloads/issues/new?template=03-idee.yml)
 
 Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern auch aus Bildern.
 
@@ -56,9 +62,15 @@ Zoom up to 5× at the pointer. Hold the middle mouse button to pan. Click the zo
 
 The highlighted number next to Nozzle identifies the active P3C hotend. **≈** marks estimated times. Click the circled **i** for the last status report and operating hours when available.
 
-### Missing your printer?
+### Which printers have been tested?
 
-P3C and H2S were tested on real hardware. Other models may be missing or partially supported. [Help test a printer](https://github.com/Thorty88/TPM-Downloads/issues/new?template=01-druckertest.yml) · [Report a bug](https://github.com/Thorty88/TPM-Downloads/issues/new?template=02-fehler.yml) · [Suggest an improvement](https://github.com/Thorty88/TPM-Downloads/issues/new?template=03-idee.yml)
+**Tested on hardware** · P3C with AMS 3P and H2S with two AMS 2 Pro units. We checked live video and status reports. Other configurations may behave differently.
+
+**Not yet tested on hardware** · A1 mini, A1, A2L, P1P, P1S, P2S, H3C, X1, X1 Carbon, X1E, X2D, H2C, H2D, H2D Pro.
+
+We rely on community feedback for these models. Does TPM detect your printer? Do live video, temperatures and filament readings work? Even if everything works, please tell us your printer model, TPM version, firmware and connected AMS units. Reports for unlisted models are welcome too.
+
+[Help test a printer](https://github.com/Thorty88/TPM-Downloads/issues/new?template=01-druckertest.yml) · [Report a bug](https://github.com/Thorty88/TPM-Downloads/issues/new?template=02-fehler.yml) · [Suggest an improvement](https://github.com/Thorty88/TPM-Downloads/issues/new?template=03-idee.yml)
 
 Issues are public. Remove access codes, IP addresses and serial numbers from text and screenshots.
 
