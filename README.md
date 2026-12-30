@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.1.5 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.1.6 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.5/TPM-0.1.5-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.5)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.6/TPM-0.1.6-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.6)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -16,6 +16,10 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 2. Öffne am Drucker **Einstellungen → Netzwerk → Nur LAN**. Lies IP und Zugangscode ab. „Nur LAN“ kann ausgeschaltet bleiben. Für das Kamerabild aktiviere auf unterstützten Geräten „Liveansicht im LAN-Modus“.
 3. Wähle **Drucker hinzufügen** und prüfe das gefundene Gerät. Die [bebilderte Einrichtung](https://github.com/Thorty88/TPM-Downloads/wiki/DE-03) erklärt auch die manuelle Eingabe. F1 öffnet die Programmhilfe.
 
+**Kein Treffer?** Klicke auf **Erneut suchen**. Über **Diagnose kopieren** kannst du das Suchprotokoll selbst weitergeben. TPM sendet es nicht automatisch. Wenn die manuelle Prüfung fehlschlägt, vergleiche die IP-Adresse mit der Anzeige am Drucker.
+
+![Druckersuche ohne Treffer und Diagnose](images/DE-search-none016.png)
+
 ![Beispiel für IP, Zugangscode und LAN-Liveansicht](images/lan-display.png)
 
 ### Kamera und Druckdaten
@@ -28,9 +32,11 @@ Die hervorgehobene Nummer hinter „Düse“ zeigt beim P3C das aufgenommene Hot
 
 ### Strommessung und Druckhistorie
 
-Ordne jedem Drucker eine Messsteckdose zu. Im Hauptfenster stehen die aktuelle Leistung in Watt und der Verbrauch des Druckauftrags in kWh. Die Statistik trennt den Druckverbrauch vom Gesamtverbrauch. Filtere nach Tag, Monat, Jahr oder eigenem Zeitraum. LEDVANCE wurde am Gerät getestet, Shelly mit Beispieldaten.
+Ordne jedem Drucker eine Messsteckdose zu. Im Hauptfenster stehen die aktuelle Leistung in Watt und der Verbrauch des Druckauftrags in kWh. Die Statistik trennt den Druckverbrauch vom Gesamtverbrauch. Filtere nach Tag, Monat, Jahr oder eigenem Zeitraum. Ein Klick auf die Wattzahl zeigt weitere Messwerte. In der **Historie** über den Einstellungen findest du Leistungsspitzen mit Uhrzeit, Ereignisse und die Kosten je Druck zum aktuellen Strompreis.
 
-![Historie und Statistik · Beispieldaten](images/DE-statistics0015.png)
+**Beim Update beachten** – TPM unterstützt ab 0.1.6 ausschließlich Shelly. LEDVANCE-Zuordnungen entfallen. Die bisherige Historie und Shelly-Zuordnungen bleiben erhalten. Erkennung und Messwerte wurden mit einem Shelly Plug M Gen3 ohne Passwort geprüft. Die RPC-Anmeldung wurde simuliert.
+
+![Historie und Statistik · Beispieldaten](images/DE-statistics1016.png)
 
 [Strommessung](https://github.com/Thorty88/TPM-Downloads/wiki/DE-15) · [Historie und Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16)
 
@@ -50,7 +56,7 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.1.5 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.5/TPM-0.1.5-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.5)
+[**Download TPM 0.1.6 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.6/TPM-0.1.6-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.6)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
@@ -61,6 +67,10 @@ Monitor two Bambu Lab printers side by side. See the job, current step and progr
 1. Download the single setup EXE with the .NET runtime included. Windows may warn about the self-signed test certificate. If TPM is already installed, use Check for updates.
 2. On the printer, go to **Settings → Network → LAN Only**. Read the IP address and access code. LAN Only can stay off. Enable live view in LAN mode for video on supported printers.
 3. Select **Add printer** and verify the detected device. The [illustrated setup guide](https://github.com/Thorty88/TPM-Downloads/wiki/EN-03) also covers manual entry. Press F1 for help.
+
+**No printers found?** Select **Search again**. Use **Copy diagnostics** to share the discovery log yourself. TPM never sends it automatically. If the manual check fails, compare the IP address with the one displayed on your printer.
+
+![Discovery with no results and diagnostics](images/EN-search-none016.png)
 
 ![Example IP address, access code and LAN live view](images/lan-display.png)
 
@@ -74,9 +84,11 @@ The highlighted number next to Nozzle identifies the active P3C hotend. **≈** 
 
 ### Power and print history
 
-Assign a metering plug to each printer. See current power in watts and energy per job in kWh. Filter by day, month, year or a custom date range and compare printing energy with total energy. LEDVANCE was tested on hardware and Shelly in simulation.
+Assign a metering plug to each printer. See current power in watts and energy per job in kWh. Filter by day, month, year or a custom date range and compare printing energy with total energy. Click the watt reading for more details. Open **History** above Settings for timestamped power peaks, events and job costs at the current electricity rate.
 
-![History and statistics · Sample data](images/EN-statistics0015.png)
+**Upgrading** – Starting with 0.1.6, TPM supports Shelly only. LEDVANCE assignments are removed. Existing history and Shelly assignments are retained. Discovery and readings were tested with a Shelly Plug M Gen3 without a password. RPC sign-in was simulated.
+
+![History and statistics · Sample data](images/EN-statistics1016.png)
 
 [Power monitoring](https://github.com/Thorty88/TPM-Downloads/wiki/EN-15) · [History and statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16)
 
@@ -96,4 +108,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.1.5 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.1.6 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
