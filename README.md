@@ -1,14 +1,22 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.1.6 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.1.7 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.6/TPM-0.1.6-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.6)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.7/TPM-0.1.7-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.7)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
 ![TPM mit P3C und H2S, Beispieldaten](images/DE-meter-main015.png)
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
+
+### Neu in 0.1.7 · Shellys ohne Drucker
+
+Du kannst eine oder mehrere Shelly-Steckdosen einrichten, auch wenn TPM keinen Drucker findet. Öffne **Einstellungen → Strommessung → Ohne Drucker**. Wähle **+ Neue Steckdose** und dann das gefundene Gerät oder gib seine lokale IP-Adresse ein. **Prüfen und speichern** zeigt Leistung und Zählerstand. TPM liest nur Daten und schaltet keine Steckdose.
+
+Unter **Historie → Steckdosen** vergleichst du den Verbrauch aller oder einzelner Geräte. TPM erfasst ab 0.1.7 die Zeiten, in denen es läuft und die Steckdose erreicht. Der Zählerstand der Shelly kann ältere Messungen enthalten. Beim Entfernen bleiben die erfassten Werte erhalten. Die neue Einrichtung ohne Drucker wurde mit simulierten Geräten getestet.
+
+![Steckdosen im Monatsvergleich mit Beispieldaten](images/DE-history017.png)
 
 ### Installation und erster Start
 
@@ -56,11 +64,19 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.1.6 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.6/TPM-0.1.6-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.6)
+[**Download TPM 0.1.7 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.7/TPM-0.1.7-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.7)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
+
+### New in 0.1.7 · Shelly meters without a printer
+
+Set up one or more Shelly meters even when TPM cannot find a printer. Open **Settings → Power → Without printer**. Choose **+ New outlet** and select a discovered device or enter its local IP address. **Check and save** shows current power and meter total. TPM only reads data and never switches an outlet.
+
+In **History → Outlets**, compare energy use for all outlets or filter by device. Starting with 0.1.7, TPM records intervals when it is running and can reach the meter. The Shelly total may include earlier usage. Removing an outlet keeps its history. The new standalone setup was tested with simulated devices.
+
+![Monthly outlet comparison with sample data](images/EN-history017.png)
 
 ### Getting started
 
@@ -108,4 +124,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.1.6 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.1.7 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
