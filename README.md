@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.1.8 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.1.9 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.8/TPM-0.1.8-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.8)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.9/TPM-0.1.9-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.9)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -10,7 +10,15 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
-### Neu in 0.1.8 · Drucker und Strom
+### Neu in 0.1.9 · Düsenfarben beim P3C und H3C
+
+Düse 3 kühlt von **210 auf 107 °C** ab. Rahmen und Temperatur sind jetzt blau. Von **104 bis 110 °C** ist die Düse im Zielbereich und wird grün. Die gerade druckende Düse 2 bleibt rot.
+
+![P3C mit sieben Hotends und abkühlender Düse 3 · Beispieldaten](images/DE-nozzle019.png)
+
+[Alle Temperaturfarben mit Beispielen](https://github.com/Thorty88/TPM-Downloads/wiki/DE-08)
+
+### Drucker und Strom
 
 Die Seitenleiste hat jetzt zwei Bereiche mit eigener **Übersicht** und **Historie**. Unter **Strom** siehst du die aktuelle Gesamtleistung, den heutigen Verbrauch und die Kosten. Bei jeder Steckdose stehen Watt, Tagesverbrauch und Zählerstand in kWh. Die Historie öffnet sich direkt im Hauptfenster. Mit **Zurück** kommst du zur passenden Übersicht.
 
@@ -70,13 +78,21 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.1.8 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.8/TPM-0.1.8-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.8)
+[**Download TPM 0.1.9 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.9/TPM-0.1.9-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.9)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
-### New in 0.1.8 · Printers and Power
+### New in 0.1.9 · P3C and H3C nozzle colours
+
+Nozzle 3 is cooling from **210 to 107 °C**. Its border and temperature are now blue. At **104 to 110 °C**, the nozzle is within range and turns green. Nozzle 2 stays red while printing.
+
+![P3C with seven hotends and nozzle 3 cooling · Sample data](images/EN-nozzle019.png)
+
+[All nozzle colours with examples](https://github.com/Thorty88/TPM-Downloads/wiki/EN-08)
+
+### Printers and Power
 
 Each sidebar section has its own **Overview** and **History**. **Power** shows combined live power, today's energy and costs. Each outlet shows watts, daily energy and the meter total in kWh. History opens inside the main window. Select **Back** to return to the corresponding overview.
 
@@ -136,4 +152,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.1.8 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.1.9 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
