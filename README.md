@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.1.7 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.1.8 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.7/TPM-0.1.7-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.7)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.8/TPM-0.1.8-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.8)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -10,13 +10,19 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
-### Neu in 0.1.7 · Shellys ohne Drucker
+### Neu in 0.1.8 · Drucker und Strom
 
-Du kannst eine oder mehrere Shelly-Steckdosen einrichten, auch wenn TPM keinen Drucker findet. Öffne **Einstellungen → Strommessung → Ohne Drucker**. Wähle **+ Neue Steckdose** und dann das gefundene Gerät oder gib seine lokale IP-Adresse ein. **Prüfen und speichern** zeigt Leistung und Zählerstand. TPM liest nur Daten und schaltet keine Steckdose.
+Die Seitenleiste hat jetzt zwei Bereiche mit eigener **Übersicht** und **Historie**. Unter **Strom** siehst du die aktuelle Gesamtleistung, den heutigen Verbrauch und die Kosten. Bei jeder Steckdose stehen Watt, Tagesverbrauch und Zählerstand in kWh. Die Historie öffnet sich direkt im Hauptfenster. Mit **Zurück** kommst du zur passenden Übersicht.
 
-Unter **Historie → Steckdosen** vergleichst du den Verbrauch aller oder einzelner Geräte. TPM erfasst ab 0.1.7 die Zeiten, in denen es läuft und die Steckdose erreicht. Der Zählerstand der Shelly kann ältere Messungen enthalten. Beim Entfernen bleiben die erfassten Werte erhalten. Die neue Einrichtung ohne Drucker wurde mit simulierten Geräten getestet.
+![Stromübersicht mit zwei Druckern und einer gemeinsamen Lüftung · Beispieldaten](images/DE-power018.png)
 
-![Steckdosen im Monatsvergleich mit Beispieldaten](images/DE-history017.png)
+**Druckerversorgung schützen**
+Ordne die Stromversorgung unter **Einstellungen → Strommessung** dem richtigen Drucker zu. Nur dann verlangt TPM zum Ausschalten eine aktuelle Leerlaufmeldung und deine Bestätigung. Steckdosen mit der Zuordnung **Ohne Drucker** lassen sich direkt schalten.
+
+**Lüftung einrichten**
+Speichere die Lüftung als **Shelly RPC · Switch** mit **Ohne Drucker**. Unter **Strom → Übersicht → Bei Druckstart einschalten** wählst du die Steckdose je Drucker aus, trägst den Nachlauf in Minuten ein und speicherst. Die Automatik ist anfangs deaktiviert. Bei 0 Minuten bleibt die Lüftung an. Teilen sich zwei Drucker eine Lüftung, gilt das späteste Nachlaufende. Lass TPM geöffnet. Nur von TPM automatisch eingeschaltetes Zubehör wird automatisch ausgeschaltet.
+
+Die Schaltfunktionen wurden mit simulierten Geräten geprüft. Rückmeldungen zum Einsatz mit echten Shellys sind [auf GitHub willkommen](https://github.com/Thorty88/TPM-Downloads/issues).
 
 ### Installation und erster Start
 
@@ -40,11 +46,11 @@ Die hervorgehobene Nummer hinter „Düse“ zeigt beim P3C das aufgenommene Hot
 
 ### Strommessung und Druckhistorie
 
-Ordne jedem Drucker eine Messsteckdose zu. Im Hauptfenster stehen die aktuelle Leistung in Watt und der Verbrauch des Druckauftrags in kWh. Die Statistik trennt den Druckverbrauch vom Gesamtverbrauch. Filtere nach Tag, Monat, Jahr oder eigenem Zeitraum. Ein Klick auf die Wattzahl zeigt weitere Messwerte. In der **Historie** über den Einstellungen findest du Leistungsspitzen mit Uhrzeit, Ereignisse und die Kosten je Druck zum aktuellen Strompreis.
+Ordne jedem Drucker eine Messsteckdose zu. Im Hauptfenster stehen die aktuelle Leistung in Watt und der Verbrauch des Druckauftrags in kWh. Die Statistik trennt den Druckverbrauch vom Gesamtverbrauch. Filtere nach Tag, Monat, Jahr oder eigenem Zeitraum. Ein Klick auf die Wattzahl zeigt weitere Messwerte. Unter **Drucker → Historie** findest du Leistungsspitzen mit Uhrzeit, Ereignisse und die Kosten je Druck zum aktuellen Strompreis.
 
 **Beim Update beachten** – TPM unterstützt ab 0.1.6 ausschließlich Shelly. LEDVANCE-Zuordnungen entfallen. Die bisherige Historie und Shelly-Zuordnungen bleiben erhalten. Erkennung und Messwerte wurden mit einem Shelly Plug M Gen3 ohne Passwort geprüft. Die RPC-Anmeldung wurde simuliert.
 
-![Historie und Statistik · Beispieldaten](images/DE-statistics1016.png)
+![Historie und Statistik · Beispieldaten](images/DE-jobs018.png)
 
 [Strommessung](https://github.com/Thorty88/TPM-Downloads/wiki/DE-15) · [Historie und Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16)
 
@@ -64,19 +70,25 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.1.7 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.7/TPM-0.1.7-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.7)
+[**Download TPM 0.1.8 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.8/TPM-0.1.8-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.8)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
-### New in 0.1.7 · Shelly meters without a printer
+### New in 0.1.8 · Printers and Power
 
-Set up one or more Shelly meters even when TPM cannot find a printer. Open **Settings → Power → Without printer**. Choose **+ New outlet** and select a discovered device or enter its local IP address. **Check and save** shows current power and meter total. TPM only reads data and never switches an outlet.
+Each sidebar section has its own **Overview** and **History**. **Power** shows combined live power, today's energy and costs. Each outlet shows watts, daily energy and the meter total in kWh. History opens inside the main window. Select **Back** to return to the corresponding overview.
 
-In **History → Outlets**, compare energy use for all outlets or filter by device. Starting with 0.1.7, TPM records intervals when it is running and can reach the meter. The Shelly total may include earlier usage. Removing an outlet keeps its history. The new standalone setup was tested with simulated devices.
+![Power overview with printers and a ventilation outlet · Sample data](images/EN-power018.png)
 
-![Monthly outlet comparison with sample data](images/EN-history017.png)
+**Protect printer power**
+Assign each printer supply to the correct printer under **Settings → Power**. Only then does TPM require a current idle report and confirmation before switching it off. Outlets saved with **Without printer** can be switched directly.
+
+**Set up ventilation**
+Save the fan as **Shelly RPC · Switch** with **Without printer**. Under **Power → Overview → Switch on at print start**, choose the outlet for each printer, enter the run-on time in minutes and save. Automation is disabled by default. Zero minutes leaves the fan on. If two printers share a fan, the last timer determines when it stops. Keep TPM open. Automatic switch-off only applies to accessories that TPM turned on automatically.
+
+Switching has been tested with simulated devices. Please [share your experience with physical Shellys on GitHub](https://github.com/Thorty88/TPM-Downloads/issues).
 
 ### Getting started
 
@@ -100,11 +112,11 @@ The highlighted number next to Nozzle identifies the active P3C hotend. **≈** 
 
 ### Power and print history
 
-Assign a metering plug to each printer. See current power in watts and energy per job in kWh. Filter by day, month, year or a custom date range and compare printing energy with total energy. Click the watt reading for more details. Open **History** above Settings for timestamped power peaks, events and job costs at the current electricity rate.
+Assign a metering plug to each printer. See current power in watts and energy per job in kWh. Filter by day, month, year or a custom date range and compare printing energy with total energy. Click the watt reading for more details. Open **Printers → History** for timestamped power peaks, events and job costs at the current electricity rate.
 
 **Upgrading** – Starting with 0.1.6, TPM supports Shelly only. LEDVANCE assignments are removed. Existing history and Shelly assignments are retained. Discovery and readings were tested with a Shelly Plug M Gen3 without a password. RPC sign-in was simulated.
 
-![History and statistics · Sample data](images/EN-statistics1016.png)
+![History and statistics · Sample data](images/EN-jobs018.png)
 
 [Power monitoring](https://github.com/Thorty88/TPM-Downloads/wiki/EN-15) · [History and statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16)
 
@@ -124,4 +136,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.1.7 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.1.8 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
