@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.2.2 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.2.3 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.2/TPM-0.2.2-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.2)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.3/TPM-0.2.3-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.3)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -10,11 +10,11 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
-### Neu in 0.2.2 · Wartungshinweise und Filamentstrecke
+### Neu in 0.2.3 · Stromverbrauch und Updatehinweise
 
-Über der Versionsnummer siehst du bis zu zwei [Wartungshinweise](https://github.com/Thorty88/TPM-Downloads/wiki/DE-19). Ein Klick öffnet die Aufgabe am passenden Drucker. Über die Zahl erreichst du alle Hinweise. Beim H2S kannst du Filterwechsel und Reinigung der Abdeckung getrennt planen.
+In der [Druckhistorie](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16) zeigen kWh mit Sternchen (\*) an, dass nur ein Teil des Stromverbrauchs erfasst wurde. Zeige auf den Wert oder öffne die Auftragsdetails, um die Messlücke zu sehen. Die Kosten beziehen sich auf den erfassten Anteil. Der Durchschnitt enthält nur vollständig gemessene erfolgreiche Drucke.
 
-Fehlende Filamentlängen lädt TPM nach einem Neustart nach. Für abgeschlossene Drucke ergänzt TPM die Meter in [Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16) und Erfolgen, wenn sich die Druckdatei eindeutig zuordnen lässt.
+Ein Klick auf die Versionsnummer öffnet das [Updatefenster](https://github.com/Thorty88/TPM-Downloads/wiki/DE-13). Die Installation bestätigst du separat. Das Ergebnis erscheint links bei den [Wartungshinweisen](https://github.com/Thorty88/TPM-Downloads/wiki/DE-19). Mit × entfernst du den Eintrag.
 
 ![Wartung · Beispieldaten](images/DE-maintenance021.png)
 
@@ -100,17 +100,17 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.2.2 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.2/TPM-0.2.2-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.2)
+[**Download TPM 0.2.3 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.3/TPM-0.2.3-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.3)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
-### New in 0.2.2 · Maintenance notices and filament length
+### New in 0.2.3 · Energy readings and update notices
 
-The sidebar shows up to two [maintenance notices](https://github.com/Thorty88/TPM-Downloads/wiki/EN-19) above the version number. Click a notice to open the task for that printer, or the count to see all notices. Schedule H2S filter replacement and cover cleaning separately.
+In [print history](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16), an asterisk (\*) beside kWh marks a partial energy reading. Hover over the value or open the job details to check for gaps. Costs cover only recorded energy. The average includes only successful jobs with complete readings.
 
-TPM retries missing filament lengths after a restart. For completed prints, TPM updates [statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16) and achievements when a cached file uniquely matches the job.
+Click the version number once to open the [update window](https://github.com/Thorty88/TPM-Downloads/wiki/EN-13). Confirm installation separately. The result appears alongside [maintenance notices](https://github.com/Thorty88/TPM-Downloads/wiki/EN-19) in the sidebar. Use × to dismiss it.
 
 ![Maintenance · Sample data](images/EN-maintenance021.png)
 
@@ -196,4 +196,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.2.2 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.2.3 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
