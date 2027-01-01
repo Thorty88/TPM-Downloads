@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.2.0 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.2.1 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.0/TPM-0.2.0-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.0)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.1/TPM-0.2.1-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.1)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -10,7 +10,13 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
-### Neu in 0.2.0 · Historie und Statistik
+### Neu in 0.2.1 · Wartung und Spulenanzeige
+
+Unter **Drucker → Wartung** legst du die Intervalle je Gerät und Aufgabe fest. TPM zeigt, wann die nächste Wartung ansteht. Die Spulenkarten zeigen die Restmenge als farbigen Ring. Ein freier Platz ist als „Leer“ gekennzeichnet. [Wartung](https://github.com/Thorty88/TPM-Downloads/wiki/DE-19)
+
+![Wartung · Beispieldaten](images/DE-maintenance021.png)
+
+### Historie und Statistik
 
 Unter **Drucker → Historie → Statistik** findest du jetzt die Filamentstrecke in Metern neben dem Gewicht in Gramm. Die Tabelle zeigt die bekannten Slicerwerte erfolgreicher Drucke je Drucker und insgesamt. Unter **Druckaufträge** bleiben die Spalten auch bei langen Namen ausgerichtet. Fahre mit der Maus über den gekürzten Namen, um ihn vollständig zu lesen. [Historie und Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16)
 
@@ -92,13 +98,19 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.2.0 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.0/TPM-0.2.0-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.0)
+[**Download TPM 0.2.1 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.1/TPM-0.2.1-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.1)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
-### New in 0.2.0 · History and statistics
+### New in 0.2.1 · Maintenance and spools
+
+In **Printers → Maintenance**, set the interval for each task on each printer. TPM shows when service is due. A coloured ring shows remaining filament. Vacant slots are labelled “Empty”. [Maintenance](https://github.com/Thorty88/TPM-Downloads/wiki/EN-19)
+
+![Maintenance · Sample data](images/EN-maintenance021.png)
+
+### History and statistics
 
 In **Printers → History → Statistics**, you can now see filament length in metres alongside weight in grams. The table totals available slicer values for successful prints by printer and across all printers. In **Print jobs**, long names stay in their column. Hover over a shortened name to read it in full. [History and statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16)
 
@@ -180,4 +192,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.2.0 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.2.1 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
