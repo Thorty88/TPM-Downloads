@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.1.10 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.2.0 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.10/TPM-0.1.10-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.10)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.0/TPM-0.2.0-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.0)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -10,7 +10,13 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
-### Neu in 0.1.10 · 46 Erfolge in 13 Kategorien
+### Neu in 0.2.0 · Historie und Statistik
+
+Unter **Drucker → Historie → Statistik** findest du jetzt die Filamentstrecke in Metern neben dem Gewicht in Gramm. Die Tabelle zeigt die bekannten Slicerwerte erfolgreicher Drucke je Drucker und insgesamt. Unter **Druckaufträge** bleiben die Spalten auch bei langen Namen ausgerichtet. Fahre mit der Maus über den gekürzten Namen, um ihn vollständig zu lesen. [Historie und Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16)
+
+![Filamentstrecke je Drucker · Beispieldaten](images/DE-statistics020.png)
+
+### 46 Erfolge in 13 Kategorien
 
 Klicke links auf den Pokal, um deine Erfolge zu sehen. Bei jeder offenen Stufe siehst du, wie viel dir noch fehlt. Auf Wunsch meldet TPM neue Erfolge, bis du den Hinweis über × schließt.
 
@@ -66,7 +72,7 @@ Ordne jedem Drucker eine Messsteckdose zu. Im Hauptfenster stehen die aktuelle L
 
 **Beim Update beachten** – TPM unterstützt ab 0.1.6 ausschließlich Shelly. LEDVANCE-Zuordnungen entfallen. Die bisherige Historie und Shelly-Zuordnungen bleiben erhalten. Erkennung und Messwerte wurden mit einem Shelly Plug M Gen3 ohne Passwort geprüft. Die RPC-Anmeldung wurde simuliert.
 
-![Historie und Statistik · Beispieldaten](images/DE-jobs018.png)
+![Gekürzter Auftragsname · Beispieldaten](images/DE-jobs020.png)
 
 [Strommessung](https://github.com/Thorty88/TPM-Downloads/wiki/DE-15) · [Historie und Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16)
 
@@ -86,13 +92,19 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.1.10 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.10/TPM-0.1.10-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.10)
+[**Download TPM 0.2.0 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.0/TPM-0.2.0-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.0)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
-### New in 0.1.10 · 46 achievements in 13 categories
+### New in 0.2.0 · History and statistics
+
+In **Printers → History → Statistics**, you can now see filament length in metres alongside weight in grams. The table totals available slicer values for successful prints by printer and across all printers. In **Print jobs**, long names stay in their column. Hover over a shortened name to read it in full. [History and statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16)
+
+![Filament length by printer · Sample data](images/EN-statistics020.png)
+
+### 46 achievements in 13 categories
 
 Select the trophy in the sidebar to see your achievements. Each pending milestone shows how far you have to go. Optional notifications stay visible until you dismiss them with ×.
 
@@ -148,7 +160,7 @@ Assign a metering plug to each printer. See current power in watts and energy pe
 
 **Upgrading** – Starting with 0.1.6, TPM supports Shelly only. LEDVANCE assignments are removed. Existing history and Shelly assignments are retained. Discovery and readings were tested with a Shelly Plug M Gen3 without a password. RPC sign-in was simulated.
 
-![History and statistics · Sample data](images/EN-jobs018.png)
+![Shortened job name · Sample data](images/EN-jobs020.png)
 
 [Power monitoring](https://github.com/Thorty88/TPM-Downloads/wiki/EN-15) · [History and statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16)
 
@@ -168,4 +180,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.1.10 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.2.0 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
