@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.2.1 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.2.2 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.1/TPM-0.2.1-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.1)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.2/TPM-0.2.2-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.2)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -10,9 +10,11 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
-### Neu in 0.2.1 · Wartung und Spulenanzeige
+### Neu in 0.2.2 · Wartungshinweise und Filamentstrecke
 
-Unter **Drucker → Wartung** legst du die Intervalle je Gerät und Aufgabe fest. TPM zeigt, wann die nächste Wartung ansteht. Die Spulenkarten zeigen die Restmenge als farbigen Ring. Ein freier Platz ist als „Leer“ gekennzeichnet. [Wartung](https://github.com/Thorty88/TPM-Downloads/wiki/DE-19)
+Über der Versionsnummer siehst du bis zu zwei [Wartungshinweise](https://github.com/Thorty88/TPM-Downloads/wiki/DE-19). Ein Klick öffnet die Aufgabe am passenden Drucker. Über die Zahl erreichst du alle Hinweise. Beim H2S kannst du Filterwechsel und Reinigung der Abdeckung getrennt planen.
+
+Fehlende Filamentlängen lädt TPM nach einem Neustart nach. Für abgeschlossene Drucke ergänzt TPM die Meter in [Statistik](https://github.com/Thorty88/TPM-Downloads/wiki/DE-16) und Erfolgen, wenn sich die Druckdatei eindeutig zuordnen lässt.
 
 ![Wartung · Beispieldaten](images/DE-maintenance021.png)
 
@@ -98,15 +100,17 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.2.1 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.1/TPM-0.2.1-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.1)
+[**Download TPM 0.2.2 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.2.2/TPM-0.2.2-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.2.2)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
-### New in 0.2.1 · Maintenance and spools
+### New in 0.2.2 · Maintenance notices and filament length
 
-In **Printers → Maintenance**, set the interval for each task on each printer. TPM shows when service is due. A coloured ring shows remaining filament. Vacant slots are labelled “Empty”. [Maintenance](https://github.com/Thorty88/TPM-Downloads/wiki/EN-19)
+The sidebar shows up to two [maintenance notices](https://github.com/Thorty88/TPM-Downloads/wiki/EN-19) above the version number. Click a notice to open the task for that printer, or the count to see all notices. Schedule H2S filter replacement and cover cleaning separately.
+
+TPM retries missing filament lengths after a restart. For completed prints, TPM updates [statistics](https://github.com/Thorty88/TPM-Downloads/wiki/EN-16) and achievements when a cached file uniquely matches the job.
 
 ![Maintenance · Sample data](images/EN-maintenance021.png)
 
@@ -192,4 +196,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.2.1 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.2.2 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
