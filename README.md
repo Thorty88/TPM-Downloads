@@ -1,8 +1,8 @@
 # Th0rtys Printer Monitor
 
-**TPM 0.1.9 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+**TPM 0.1.10 · Windows x64** · [English](#english) · [Ko-fi](https://ko-fi.com/tflfilamentlager)
 
-[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.9/TPM-0.1.9-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.9)
+[**Setup herunterladen**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.10/TPM-0.1.10-Setup-x64.exe) · [Anleitung](https://github.com/Thorty88/TPM-Downloads/wiki/Anleitung) · [Versionshinweise](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.10)
 
 Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern stehen Auftrag, Arbeitsschritt und Fortschritt. Darunter vergleichst du Schicht, Laufzeit, Restzeit und Filamentmenge. Du kannst einen Drucker auf einen zweiten Monitor ziehen.
 
@@ -10,7 +10,15 @@ Mit TPM siehst du zwei Bambu-Lab-Drucker gleichzeitig. Über den Kamerabildern s
 
 *Beispieldaten mit Testbildern. Links siehst du sieben Hotends, rechts beide AMS 2 Pro.*
 
-### Neu in 0.1.9 · Düsenfarben beim P3C und H3C
+### Neu in 0.1.10 · 46 Erfolge in 13 Kategorien
+
+Klicke links auf den Pokal, um deine Erfolge zu sehen. Bei jeder offenen Stufe siehst du, wie viel dir noch fehlt. Auf Wunsch meldet TPM neue Erfolge, bis du den Hinweis über × schließt.
+
+Bei älteren Drucken zählen die bereits gespeicherten Angaben. TPM ergänzt fehlende Filamentlängen nicht rückwirkend. [So zählen deine Drucke](https://github.com/Thorty88/TPM-Downloads/wiki/DE-18)
+
+![Erfolge · Beispieldaten](images/DE-achievements0110.png)
+
+### Düsenfarben beim P3C und H3C
 
 Düse 3 kühlt von **210 auf 107 °C** ab. Rahmen und Temperatur sind jetzt blau. Von **104 bis 110 °C** ist die Düse im Zielbereich und wird grün. Die gerade druckende Düse 2 bleibt rot.
 
@@ -78,13 +86,21 @@ Issues sind öffentlich. Entferne Zugangscodes, IP-Adressen und Seriennummern au
 
 ## English
 
-[**Download TPM 0.1.9 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.9/TPM-0.1.9-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.9)
+[**Download TPM 0.1.10 for Windows x64**](https://github.com/Thorty88/TPM-Downloads/releases/download/v0.1.10/TPM-0.1.10-Setup-x64.exe) · [Guide](https://github.com/Thorty88/TPM-Downloads/wiki/Guide) · [Release notes](https://github.com/Thorty88/TPM-Downloads/releases/tag/v0.1.10)
 
 Monitor two Bambu Lab printers side by side. See the job, current step and progress above each video. Compare layers, elapsed time, remaining time and filament usage below. Detach a printer to move it to another monitor.
 
 ![TPM with sample data and test images for P3C and H2S](images/EN-meter-main015.png)
 
-### New in 0.1.9 · P3C and H3C nozzle colours
+### New in 0.1.10 · 46 achievements in 13 categories
+
+Select the trophy in the sidebar to see your achievements. Each pending milestone shows how far you have to go. Optional notifications stay visible until you dismiss them with ×.
+
+Older prints count with their recorded data. TPM does not fill in missing filament lengths retroactively. [How your prints count](https://github.com/Thorty88/TPM-Downloads/wiki/EN-18)
+
+![Achievements · Sample data](images/EN-achievements0110.png)
+
+### P3C and H3C nozzle colours
 
 Nozzle 3 is cooling from **210 to 107 °C**. Its border and temperature are now blue. At **104 to 110 °C**, the nozzle is within range and turns green. Nozzle 2 stays red while printing.
 
@@ -152,4 +168,4 @@ Issues are public. Remove access codes, IP addresses and serial numbers from tex
 
 ---
 
-TPM 0.1.9 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
+TPM 0.1.10 · Avalonia · Windows Media Foundation · [Ko-fi](https://ko-fi.com/tflfilamentlager)
